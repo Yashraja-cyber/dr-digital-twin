@@ -13,7 +13,7 @@
 ## 👥 Team Details
 
 * **Team Name:** Digital Twin Innovator
-* **Lead / Developer:** Yashraj
+* **Lead / Developer:** Yaswanth Rajamanickam
 * **Role:** AI/ML Engineering, Digital Twin Physiological Modeling & Dashboard Architecture
 * **Contact & GitHub:** [@Yashraja-cyber](https://github.com/Yashraja-cyber)
 
@@ -21,7 +21,7 @@
 
 ## 🏫 College / Incubator Information
 
-* **Institution:** University Engineering & Technology Incubator
+* **Institution:** SRM UNIVERSITY & KRCE (TIRUCHIRAPPALLI)
 * **Department:** Computer Science & Engineering / Artificial Intelligence & Digital Health
 * **Program:** CRP Digital Twin Challenge 2026 — Happiest Health
 
